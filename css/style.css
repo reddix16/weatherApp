@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a70, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.weather {
+    width: 100%;
+    max-width: 480px;
+}
+
+.weather__container {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 24px;
+    padding: 35px;
+    color: white;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.weather__header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.weather__header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.weather__header p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.weather__search {
+    display: flex;
+    gap: 10px;
+}
+
+.weather__input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.weather__btn {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.weather__btn:hover {
+    background: #2563eb;
+}
+
+.weather__message {
+    min-height: 20px;
+    margin-top: 12px;
+    text-align: center;
+    color: #fca5a5;
+    font-size: 14px;
+}
+
+.weather__main {
+    text-align: center;
+    padding: 20px 0 30px;
+}
+
+.weather__city {
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+.weather__icon {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+.weather__temperature {
+    font-size: 55px;
+    margin-bottom: 8px;
+}
+
+.weather__condition {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.weather__details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.weather__item {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 15px 8px;
+    text-align: center;
+}
+
+.weather__item span {
+    display: block;
+    color: #cbd5e1;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.weather__item strong {
+    font-size: 15px;
+}
+
+@media (max-width: 400px) {
+    .weather__container {
+        padding: 22px;
+    }
+
+    .weather__details {
+        grid-template-columns: 1fr;
+    }
+}
